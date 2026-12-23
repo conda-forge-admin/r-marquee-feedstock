@@ -12,7 +12,7 @@ source:
   sha256: 12148d0ee96458b97dc4fab6adec1976699ed10b18d8d62c5e41da6091968f31
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
@@ -35,6 +35,17 @@ requirements:
     - {{ posix }}coreutils         # [win]
     - {{ posix }}zip               # [win]
     - cross-r-base {{ r_base }}    # [build_platform != target_platform]
+    - r-s7                         # [build_platform != target_platform]
+    - r-cli                        # [build_platform != target_platform]
+    - r-cpp11                      # [build_platform != target_platform]
+    - r-glue                       # [build_platform != target_platform]
+    - r-jpeg                       # [build_platform != target_platform]
+    - r-lifecycle                  # [build_platform != target_platform]
+    - r-png                        # [build_platform != target_platform]
+    - r-rlang >=1.1.0              # [build_platform != target_platform]
+    - r-systemfonts >=1.2.0        # [build_platform != target_platform]
+    - r-textshaping >=1.0.0        # [build_platform != target_platform]
+    - r-vctrs                      # [build_platform != target_platform]
   host:
     - r-base
     - r-s7
